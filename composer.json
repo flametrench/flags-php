@@ -1,0 +1,41 @@
+{
+    "name": "flametrench/flags",
+    "description": "Feature-flags primitive for Flametrench: named boolean flags with authz-based targeting and deterministic percentage rollouts. Spec-conformant per ADR 0021.",
+    "type": "library",
+    "license": "Apache-2.0",
+    "keywords": ["flametrench", "feature-flags", "flags", "rollout", "targeting"],
+    "homepage": "https://flametrench.dev",
+    "authors": [
+        {
+            "name": "NDC Digital, LLC",
+            "homepage": "https://flametrench.dev"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "flametrench/ids": "^0.4.0"
+    },
+    "require-dev": {
+        "pestphp/pest": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Flametrench\\Flags\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/pest"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        },
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
